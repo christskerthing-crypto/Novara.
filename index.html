@@ -1,0 +1,257 @@
+<?php
+$units = [
+ ['▦','Novara Business','Marketplace, diretório de empresas, publicidade, serviços empresariais e oportunidades comerciais.','Primeira área prioritária','p1','business',['Marketplace e diretório de empresas','Publicidade e visibilidade','Serviços empresariais','Oportunidades comerciais'],'business.html','Abrir Novara Business'],
+ ['✚','Novara Life','Descoberta de instituições de saúde, escolas, universidades, formação, beleza e bem-estar. Inclui as frentes Health e Education.','Em desenvolvimento','p2','life',['Instituições de saúde','Escolas e universidades','Formação','Beleza e bem-estar'],'life.html','Abrir Novara Life'],
+ ['↗','Novara Mobili','Mobilidade, transporte executivo, soluções para frotas, aluguer e parceiros de transporte.','Projeto-piloto a estruturar','p3','mobili',['Transporte executivo','Soluções para frotas','Aluguer','Parceiros de transporte'],'mobili.html','Abrir Novara Mobili'],
+ ['✦','Novara Talent','Identificar talento, apoiar ideias, ligar pessoas a mentores, formação, recursos e oportunidades.','Programa a desenvolver','p3','talent',['Identificar talento','Apoiar ideias','Mentores e formação','Recursos e oportunidades'],'talent.html','Abrir Novara Talent'],
+ ['⌂','Novara Property','Imobiliário, divulgação de imóveis, ligação a profissionais e oportunidades do setor.','Expansão futura','p4','property',['Divulgação de imóveis','Ligação a profissionais','Oportunidades do setor'],'property.html','Abrir Novara Property'],
+ ['◎','Novara Logistics','Conectar operadores, empresas e soluções de transporte e distribuição.','Expansão futura','p4','logistics',['Operadores e empresas','Transporte','Distribuição'],'logistics.html','Abrir Novara Logistics'],
+];
+$programs = [
+ ['♡','Novara Food','Programas de apoio alimentar e segurança alimentar com parceiros locais.'],
+ ['✎','Novara Education Fund','Bolsas, materiais escolares, formação e acesso ao conhecimento.'],
+ ['✚','Novara Health Support','Parcerias para facilitar o acesso a cuidados e informação de saúde verificada.'],
+ ['✧','Novara Talent Fund','Apoio a pessoas com ideias, competências e projetos com potencial.'],
+ ['⌘','Novara Digital Inclusion','Acesso a ferramentas digitais, competências tecnológicas e conectividade.'],
+ ['♧','Novara Community','Iniciativas comunitárias, apoio a famílias e desenvolvimento local.'],
+];
+$who = [
+ ['Pessoas e cidadãos','Encontrar serviços, informação e oportunidades.'],
+ ['Empresas','Apresentar soluções, procurar clientes e parceiros.'],
+ ['Governos e instituições','Dar visibilidade a iniciativas, serviços e necessidades públicas.'],
+ ['Investidores','Descobrir projetos e estabelecer contacto com promotores.'],
+ ['Profissionais e talentos','Apresentar competências e encontrar oportunidades.'],
+ ['Organizações sociais','Conectar necessidades comunitárias a recursos e parceiros.'],
+];
+$steps = [
+ ['Entrar','Aceder à plataforma global.'],
+ ['Identificar','Escolher uma necessidade ou área.'],
+ ['Descobrir','Pesquisar organizações, serviços e oportunidades.'],
+ ['Conectar','Solicitar contacto, apresentar proposta ou iniciar colaboração.'],
+];
+$layers = [
+ ['Experiência global','Site principal, navegação, pesquisa, idiomas'],
+ ['Unidades','Business, Life, Mobili, Talent e futuras áreas'],
+ ['Serviços partilhados','Identidade, permissões, notificações, pagamentos, suporte'],
+ ['Dados e segurança','Dados por domínio, consentimento, auditoria, proteção'],
+];
+$phases = [
+ ['Fundação global','Identidade, navegação, arquitetura e demonstração.'],
+ ['Business piloto','Perfis, anúncios, pesquisa e conexões.'],
+ ['Validação','Utilizadores-piloto, parceiros, métricas e melhorias.'],
+ ['Novas unidades','Talent e Education; preparar Health com requisitos próprios.'],
+ ['Expansão','Novos países, instituições e áreas de atuação.'],
+];
+$status = [
+ ['Identidade e visão do grupo','Definido','ok'],['Arquitetura das unidades','Planeada','ok'],
+ ['Protótipo público','Demonstrável','ok'],['Marketplace com dados reais','A construir','wip'],
+ ['Contas, pagamentos e aplicações','A financiar','todo'],['Fundação e programas','A estruturar','todo'],
+];
+$invest = [
+ ['Produto tecnológico e segurança','Orçamento detalhado'],['Equipa e operações','Contratação'],
+ ['Unidades-piloto e parceiros','Implementação'],['Programas de impacto humano','Financiamento dedicado'],
+ ['Expansão internacional','Por etapas'],
+];
+$revenue = [
+ ['Serviços empresariais','Planos e ferramentas para organizações.'],
+ ['Publicidade e visibilidade','Destaque de empresas, produtos e iniciativas.'],
+ ['Transações e intermediação','Comissões ou taxas quando houver transações elegíveis.'],
+ ['Serviços institucionais','Soluções e serviços contratados por organizações.'],
+ ['Parcerias e projetos','Programas conjuntos com entidades públicas e privadas.'],
+];
+$cats = [['comercio','▦','Comércio & Marketplace'],['tecnologia','⌘','Tecnologia & Digital'],['imobiliario','⌂','Imobiliário'],['mobilidade','↗','Mobilidade & Logística'],['consultoria','◇','Consultoria & Serviços'],['media','◎','Media & Publicidade']];
+$h = fn($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
+?><!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVARA Global Group — Beyond Business. Beyond Borders.</title>
+<meta name="description" content="Um ecossistema global que conecta empresas, pessoas, conhecimento, tecnologia e oportunidades.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="NOVARA Global Group"><span class="mark">N</span><span class="wordmark">NOVARA</span></a>
+  <nav class="top-nav">
+    <a class="nl" href="#visao">Visão</a><a class="nl" href="#unidades">Unidades</a><a class="nl" href="business.html">Business</a><a class="nl" href="#humano">Humano</a><a class="nl" href="#transparencia">Projeto</a>
+    <a class="nl" href="conta.html">Entrar</a>
+    <button class="lang" id="langBtn" type="button" aria-label="Change language">EN</button>
+    <a class="btn btn-solid" href="#parceiros" data-i18n="register">Falar connosco</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker">Angola, uma visão global</p>
+      <h1>Beyond Business. Beyond Borders.</h1>
+      <p class="lead">Um ecossistema global que conecta empresas, pessoas, conhecimento, tecnologia e oportunidades, para transformar potencial em progresso.</p>
+      <ul class="traits"><li><b>Global</b> Ambição e alcance</li><li><b>Conectado</b> Um ecossistema</li><li><b>Humano</b> Impacto com propósito</li></ul>
+      <div class="cta"><a class="btn btn-solid" href="#unidades">Conheça as unidades</a><a class="btn btn-ghost" href="#business">Explorar negócios</a></div>
+    </div>
+    <aside class="panel" aria-hidden="true">
+      <div class="orbit"><span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span><span class="core">N</span></div>
+      <p class="pn">Novara Global Group</p>
+      <ul><li>Business</li><li>Life</li><li>Human Development</li><li>Mobility</li></ul>
+    </aside>
+  </section>
+
+  <section class="sector" id="visao">
+    <div class="sec-head"><p class="kicker">A visão central</p>
+      <h2>Uma estrutura. Múltiplas soluções. Um propósito.</h2>
+      <p class="sub">A Novara nasce com uma visão internacional e uma origem angolana. A estrutura central coordena estratégia, tecnologia, governação, parcerias e padrões comuns. Cada unidade desenvolve serviços próprios e cresce de acordo com a sua capacidade operacional.</p></div>
+    <div class="flow">
+      <div><h3>Problemas fragmentados</h3><p>Pessoas, empresas e instituições têm dificuldade em encontrar parceiros, serviços, conhecimento e oportunidades.</p></div>
+      <div><h3>Conexões limitadas</h3><p>A informação e os recursos existem, mas estão dispersos, pouco acessíveis ou desligados.</p></div>
+      <div class="hl"><h3>Soluções conectadas</h3><p>A Novara aproxima os intervenientes certos e facilita a descoberta, a colaboração e a execução.</p></div>
+    </div>
+    <p class="principle">Princípio orientador: identificar necessidades reais, conectar capacidades e medir resultados.</p>
+    <div class="engines">
+      <article><h3>Motor empresarial</h3><p>Criar negócios sustentáveis, tecnologia, receitas, emprego, investimento e ligações entre mercados.</p></article>
+      <article><h3>Motor humano</h3><p>Ampliar o acesso a educação, saúde, alimentação, desenvolvimento de talentos e inclusão digital.</p></article>
+    </div>
+  </section>
+
+  <section class="sector band" id="unidades">
+    <div class="sec-head"><p class="kicker">Áreas do ecossistema</p><h2>Conheça as unidades Novara</h2>
+      <p class="sub">A marca e a experiência são únicas; cada unidade responde a necessidades específicas. As demonstrações indicam a direção dos serviços e a disponibilidade operacional será identificada com transparência. Novas unidades entram conforme necessidades comprovadas e capacidade de execução.</p></div>
+    <ul class="units">
+      <?php foreach ($units as $u): ?>
+      <li class="unit" data-slug="<?= $u[5] ?>" data-ico="<?= $u[0] ?>" data-name="<?= $h($u[1]) ?>" data-desc="<?= $h($u[2]) ?>" data-status="<?= $h($u[3]) ?>" data-cls="<?= $u[4] ?>" data-href="<?= $u[7] ?>" data-items="<?= $h(json_encode($u[6])) ?>">
+        <span class="ico"><?= $u[0] ?></span><h3><?= $h($u[1]) ?></h3><p><?= $h($u[2]) ?></p>
+        <span class="pill <?= $u[4] ?>"><?= $h($u[3]) ?></span>
+        <button class="more" type="button"><?= $h($u[8]) ?></button>
+      </li>
+      <?php endforeach; ?>
+    </ul>
+  </section>
+
+  <section class="sector" id="business">
+    <div class="sec-head"><p class="kicker">Novara Business</p><h2>Comece por aqui: descubra negócios</h2>
+      <p class="sub">A primeira unidade cria um caso de uso demonstrável: descoberta de empresas, produtos, serviços e projetos; perfis de organizações; e pedidos de contacto, parcerias e manifestações de interesse. A pesquisa abaixo já funciona com a base de dados. <a class="inline" href="business.html">Abrir a Novara Business completa</a></p></div>
+    <form class="search" id="searchForm" role="search">
+      <label class="sr" for="q">Pesquisar</label>
+      <input id="q" name="q" type="search" autocomplete="off" data-i18n-ph="searchPh" placeholder="Pesquisar empresas, produtos ou serviços...">
+      <button class="btn btn-solid" type="submit" data-i18n="search">Pesquisar</button>
+    </form>
+    <ul class="chips">
+      <?php foreach ($cats as $c): ?><li><button class="cat chip" data-cat="<?= $c[0] ?>"><?= $c[1] ?> <?= $h($c[2]) ?></button></li><?php endforeach; ?>
+    </ul>
+    <div id="results" class="results" aria-live="polite"></div>
+  </section>
+
+  <section class="sector dark" id="humano">
+    <div class="sec-head"><p class="kicker">Desenvolvimento humano</p>
+      <h2>O potencial humano não deve ser limitado pelo lugar onde alguém nasceu.</h2>
+      <p class="sub">A Novara pretende criar pontes entre necessidades, talentos, recursos e oportunidades. A Fundação Novara será uma entidade sem fins lucrativos juridicamente separada, ligada institucionalmente ao grupo, com contas e critérios transparentes.</p></div>
+    <ul class="units">
+      <?php foreach ($programs as $u): ?><li class="unit" data-slug="programa" data-ico="<?= $u[0] ?>" data-name="<?= $h($u[1]) ?>" data-desc="<?= $h($u[2]) ?>" data-status="Programa da Fundação Novara" data-cls="p3" data-href="" data-items="<?= $h(json_encode([])) ?>"><span class="ico"><?= $u[0] ?></span><h3><?= $h($u[1]) ?></h3><p><?= $h($u[2]) ?></p><button class="more" type="button" aria-haspopup="dialog">Ver detalhes</button></li><?php endforeach; ?>
+    </ul>
+  </section>
+
+  <section class="sector">
+    <div class="sec-head"><p class="kicker">Quem conectamos</p><h2>Uma infraestrutura de relações e oportunidades</h2>
+      <p class="sub">A Novara serve diferentes participantes, respeitando os seus papéis, necessidades e níveis de acesso.</p></div>
+    <ul class="who">
+      <?php foreach ($who as $w): ?><li><h3><?= $h($w[0]) ?></h3><p><?= $h($w[1]) ?></p></li><?php endforeach; ?>
+    </ul>
+    <h3 class="sub-h">Uma entrada. Múltiplos caminhos.</h3>
+    <ol class="steps">
+      <?php foreach ($steps as $i => $s): ?><li><span class="n"><?= $i + 1 ?></span><b><?= $h($s[0]) ?></b><p><?= $h($s[1]) ?></p></li><?php endforeach; ?>
+    </ol>
+    <p class="principle">Uma identidade central, com perfis, permissões e dados separados conforme a natureza de cada serviço.</p>
+  </section>
+
+  <section class="sector band" id="demo">
+    <div class="sec-head"><p class="kicker">Experimente o conceito</p><h2>Duas demonstrações que já guardam dados</h2>
+      <p class="sub">Os pedidos são gravados na base de dados do projeto. Não introduza informações confidenciais.</p></div>
+    <div class="demos">
+      <form class="form" id="interestForm" data-endpoint="api/register.php" novalidate>
+        <h3>Apresentar uma empresa</h3><p class="note">Registe o interesse da sua empresa no ecossistema.</p>
+        <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="stack">
+          <label><span>Nome de contacto</span><input name="contact_name" required autocomplete="name"></label>
+          <label><span>Nome da empresa / projeto</span><input name="company_name" required autocomplete="organization"></label>
+          <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+          <label><span>Telefone / WhatsApp</span><input name="phone" type="tel"></label>
+          <label><span>Área de atividade</span><select name="category"><option value="">Selecionar</option>
+            <?php foreach ($cats as $c): ?><option value="<?= $c[0] ?>"><?= $h($c[2]) ?></option><?php endforeach; ?></select></label>
+          <label><span>Cidade e país</span><input name="city_country" placeholder="Luanda, Angola"></label>
+          <label><span>O que gostaria de apresentar?</span><textarea name="message" rows="3"></textarea></label>
+        </div>
+        <div class="form-foot"><button class="btn btn-solid" type="submit">Enviar manifestação de interesse</button><p class="form-msg" role="status"></p></div>
+      </form>
+      <form class="form" id="talentForm" data-endpoint="api/submit.php" novalidate>
+        <h3>Apresentar um talento ou projeto</h3><p class="note">Mostre como um talento pode procurar apoio e oportunidades.</p>
+        <input type="hidden" name="kind" value="talent">
+        <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="stack">
+          <label><span>Nome</span><input name="name" required autocomplete="name"></label>
+          <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+          <label><span>Área de talento</span><input name="talent_area"></label>
+          <label><span>O que procura?</span><textarea name="seeking" rows="4" placeholder="Mentoria, formação, financiamento, parceiros…"></textarea></label>
+        </div>
+        <div class="form-foot"><button class="btn btn-solid" type="submit">Enviar pedido de apoio</button><p class="form-msg" role="status"></p></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="sector" id="transparencia">
+    <div class="sec-head"><p class="kicker">Transparência do projeto</p><h2>O que existe e o que precisamos de construir</h2>
+      <p class="sub">Distinguimos a visão, o protótipo, os serviços operacionais e as necessidades de investimento. As fontes de receita serão testadas por unidade e mercado; não assumimos receitas ou procura antes de as validar.</p></div>
+    <div class="two">
+      <div><h3 class="sub-h">Estado de desenvolvimento</h3>
+        <ul class="rows"><?php foreach ($status as $s): ?><li><span><?= $h($s[0]) ?></span><em class="st <?= $s[2] ?>"><?= $h($s[1]) ?></em></li><?php endforeach; ?></ul></div>
+      <div><h3 class="sub-h">Onde o investimento será aplicado</h3>
+        <ul class="rows"><?php foreach ($invest as $s): ?><li><span><?= $h($s[0]) ?></span><em class="st"><?= $h($s[1]) ?></em></li><?php endforeach; ?></ul>
+        <p class="note">O financiamento será organizado por fases e ligado a entregáveis verificáveis.</p></div>
+    </div>
+    <h3 class="sub-h">Arquitetura: construída para crescer sem perder unidade</h3>
+    <ul class="layers"><?php foreach ($layers as $l): ?><li><b><?= $h($l[0]) ?></b><span><?= $h($l[1]) ?></span></li><?php endforeach; ?></ul>
+    <p class="note">A escolha técnica final será validada por requisitos de escala, privacidade, segurança e custos.</p>
+    <h3 class="sub-h">Crescer por etapas, validar em cada fase</h3>
+    <ol class="steps five"><?php foreach ($phases as $i => $s): ?><li><span class="n"><?= $i + 1 ?></span><b><?= $h($s[0]) ?></b><p><?= $h($s[1]) ?></p></li><?php endforeach; ?></ol>
+    <h3 class="sub-h">Sustentabilidade: várias possibilidades de criação de valor</h3>
+    <ul class="who"><?php foreach ($revenue as $w): ?><li><h3><?= $h($w[0]) ?></h3><p><?= $h($w[1]) ?></p></li><?php endforeach; ?></ul>
+  </section>
+
+  <section class="invite" id="parceiros">
+    <h2>O próximo capítulo começa com parceiros.</h2>
+    <p>Procuramos parceiros estratégicos, investidores, instituições, especialistas e organizações que queiram ajudar a transformar esta visão numa plataforma com resultados reais. A proposta de investimento e o orçamento serão definidos após delimitar o piloto e validar os custos.</p>
+    <ul class="pillars"><li><b>Tecnologia</b>Desenvolvimento, segurança, infraestrutura e produto.</li><li><b>Mercado</b>Empresas-piloto, instituições e utilizadores iniciais.</li><li><b>Capital e execução</b>Recursos, mentoria, governação e capacidade operacional.</li></ul>
+    <form class="form dark" id="partnerForm" data-endpoint="api/submit.php" novalidate>
+      <input type="hidden" name="kind" value="partner">
+      <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="grid">
+        <label><span>Nome</span><input name="name" required autocomplete="name"></label>
+        <label><span>Organização</span><input name="organization" autocomplete="organization"></label>
+        <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+        <label><span>Como quer contribuir?</span><select name="partner_type"><option value="">Selecionar</option><option>Tecnologia</option><option>Mercado</option><option>Capital e execução</option></select></label>
+        <label class="full"><span>Mensagem</span><textarea name="message" rows="3"></textarea></label>
+      </div>
+      <div class="form-foot"><button class="btn btn-gold" type="submit">Iniciar conversa</button><p class="form-msg" role="status"></p></div>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <a class="brand" href="#inicio"><span class="mark">N</span><span class="wordmark">NOVARA</span></a>
+  <p>Beyond Business. Beyond Borders. Origem angolana, ambição internacional.<br>© 2026 Novara. Todos os direitos reservados. Protótipo demonstrativo, versão inicial.</p>
+</footer>
+<dialog id="unitDialog" aria-labelledby="udName">
+  <button class="x" type="button" id="udClose" aria-label="Fechar">×</button>
+  <span class="ico" id="udIco"></span>
+  <h3 id="udName"></h3>
+  <span class="pill" id="udStatus"></span>
+  <p id="udDesc" class="ud-desc"></p>
+  <div id="udListWrap"><p class="ud-label">O que esta área reúne</p><ul id="udList"></ul></div>
+  <p class="note" id="udNote"></p>
+  <div class="ud-actions"><button class="btn btn-solid" type="button" id="udCta"></button><button class="btn btn-line" type="button" id="udCancel">Fechar</button></div>
+</dialog>
+<script src="js/app.js"></script>
+</body>
+</html>

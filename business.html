@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novara Business — Conectamos negócios. Criamos possibilidades.</title>
+<meta name="description" content="A NOVARA aproxima empresas, empreendedores, profissionais e clientes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/business.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="business.html" aria-label="Novara Business"><span class="mark">N</span><span class="wordmark">NOVARA</span></a>
+  <nav class="top-nav">
+    <a class="back" href="index.php">← Novara Global Group</a>
+    <a class="back" href="conta.html?unit=business">Entrar / Registar</a>
+    <button class="lang" id="langBtn" type="button" aria-label="Change language">EN</button>
+    <a class="btn btn-solid" href="#participar" data-i18n="register">Registar empresa</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker" data-i18n="kicker">Ecossistema empresarial global</p>
+      <h1 data-i18n="title">Conectamos negócios. Criamos possibilidades.</h1>
+      <p class="lead" data-i18n="lead">A NOVARA aproxima empresas, empreendedores, profissionais e clientes. Descubra negócios, apresente os seus serviços e encontre novas oportunidades num só lugar.</p>
+      <div class="cta"><a class="btn btn-solid" href="#explorar" data-i18n="explore">Explorar negócios</a><a class="btn btn-ghost" href="#participar" data-i18n="present">Apresentar empresa</a></div>
+    </div>
+    <div class="orbit" aria-hidden="true"><span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span><span class="core">N</span></div>
+  </section>
+  <section class="search-wrap" aria-label="Pesquisa">
+    <form class="search" id="searchForm" role="search">
+      <label class="sr" for="q" data-i18n="searchLabel">Pesquisar</label>
+      <input id="q" name="q" type="search" autocomplete="off" data-i18n-ph="searchPh" placeholder="Pesquisar empresas, produtos ou serviços...">
+      <button class="btn btn-solid" type="submit" data-i18n="search">Pesquisar</button>
+    </form>
+    <div id="results" class="results" aria-live="polite"></div>
+  </section>
+  <section class="sector" id="explorar">
+    <div class="sec-head"><p class="kicker">NOVARA Discovery</p><h2 data-i18n="exploreTitle">Explore o ecossistema</h2>
+      <p class="sub" data-i18n="exploreSub">Um ponto de partida para descobrir empresas, produtos, serviços e oportunidades em diferentes setores.</p></div>
+    <ul class="cats">
+      <li><button class="cat" data-cat="comercio"><span class="ico">▦</span><strong data-i18n="c1">Comércio & Marketplace</strong><small data-i18n="c1d">Produtos, fornecedores e oportunidades comerciais.</small></button></li>
+      <li><button class="cat" data-cat="tecnologia"><span class="ico">⌘</span><strong data-i18n="c2">Tecnologia & Digital</strong><small data-i18n="c2d">Soluções digitais, tecnologia e inovação.</small></button></li>
+      <li><button class="cat" data-cat="imobiliario"><span class="ico">⌂</span><strong data-i18n="c3">Imobiliário</strong><small data-i18n="c3d">Imóveis, propriedades e serviços relacionados.</small></button></li>
+      <li><button class="cat" data-cat="mobilidade"><span class="ico">↗</span><strong data-i18n="c4">Mobilidade & Logística</strong><small data-i18n="c4d">Transporte, mobilidade e soluções de distribuição.</small></button></li>
+      <li><button class="cat" data-cat="consultoria"><span class="ico">◇</span><strong data-i18n="c5">Consultoria & Serviços</strong><small data-i18n="c5d">Apoio empresarial e serviços especializados.</small></button></li>
+      <li><button class="cat" data-cat="media"><span class="ico">◎</span><strong data-i18n="c6">Media & Publicidade</strong><small data-i18n="c6d">Visibilidade, comunicação e promoção de marcas.</small></button></li>
+    </ul>
+  </section>
+  <section class="sector featured">
+    <div class="sec-head"><p class="kicker">NOVARA Marketplace</p><h2 data-i18n="featTitle">Negócios em destaque</h2>
+      <p class="sub" data-i18n="featSub">Esta área será preenchida com empresas e ofertas reais à medida que os primeiros participantes aderirem.</p></div>
+    <div class="pilots">
+      <article class="pilot"><span class="tag">Pilot area 01</span><h3 data-i18n="p1t">A sua empresa pode estar aqui</h3><p data-i18n="p1d">Apresente a sua empresa aos visitantes da NOVARA. Os perfis demonstrativos não representam empresas aderentes.</p></article>
+      <article class="pilot"><span class="tag">Pilot area 02</span><h3 data-i18n="p2t">Publique os seus serviços</h3><p data-i18n="p2d">Vamos testar a procura por serviços e pedidos de orçamento.</p></article>
+      <article class="pilot"><span class="tag">Pilot area 03</span><h3 data-i18n="p3t">Encontre novas oportunidades</h3><p data-i18n="p3d">Descubra potenciais clientes, fornecedores e partners. Vamos construir oportunidades em conjunto.</p></article>
+    </div>
+  </section>
+  <section class="invite">
+    <h2 data-i18n="invTitle">Vamos construir oportunidades em conjunto.</h2>
+    <p data-i18n="invText">A NOVARA está a iniciar a sua fase de validação. Procuramos empresas, profissionais e parceiros interessados em testar a plataforma e contribuir para o seu desenvolvimento.</p>
+    <a class="btn btn-gold" href="#participar" data-i18n="join">Quero participar</a>
+  </section>
+  <section class="sector partners" id="participar">
+    <div class="sec-head"><p class="kicker">NOVARA Partners</p><h2 data-i18n="formTitle">Apresente a sua empresa.</h2>
+      <p class="sub" data-i18n="formSub">Estamos a recolher manifestações de interesse para a fase-piloto. Preencha o formulário para demonstrar interesse em integrar a primeira comunidade NOVARA.</p></div>
+    <form class="form" id="interestForm" data-endpoint="api/register.php" novalidate>
+      <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="grid">
+        <label><span data-i18n="fContact">Nome completo</span><input name="contact_name" required autocomplete="name"></label>
+        <label><span data-i18n="fCompany">Nome da empresa / projeto</span><input name="company_name" required autocomplete="organization"></label>
+        <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+        <label><span data-i18n="fPhone">Telefone / WhatsApp</span><input name="phone" type="tel" autocomplete="tel"></label>
+        <label><span data-i18n="fArea">Área de atividade</span><select name="category"><option value="" data-i18n="fSelect">Selecionar</option>
+          <option value="comercio">Comércio & Marketplace</option><option value="tecnologia">Tecnologia & Digital</option><option value="imobiliario">Imobiliário</option>
+          <option value="mobilidade">Mobilidade & Logística</option><option value="consultoria">Consultoria & Serviços</option><option value="media">Media & Publicidade</option></select></label>
+        <label><span data-i18n="fCity">Cidade e país</span><input name="city_country" placeholder="Luanda, Angola"></label>
+        <label class="full"><span data-i18n="fMsg">O que gostaria de apresentar na NOVARA?</span><textarea name="message" rows="4"></textarea></label>
+      </div>
+      <p class="note" data-i18n="fNote">Protótipo de demonstração. Não introduza informações confidenciais.</p>
+      <div class="form-foot"><button class="btn btn-solid" type="submit" data-i18n="fSend">Enviar manifestação de interesse</button><p class="form-msg" role="status"></p></div>
+    </form>
+  </section>
+</main>
+<footer class="foot">
+  <a class="brand" href="business.html"><span class="mark">N</span><span class="wordmark">NOVARA</span></a>
+  <p>© 2026 NOVARA — Global Business Ecosystem. <span data-i18n="footNote">Protótipo inicial para validação.</span></p>
+  <nav><a href="index.php">Novara Global Group</a><a href="#participar">Contact</a></nav>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

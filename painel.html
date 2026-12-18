@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/business.css"><title>Painel da empresa — Novara</title></head><body>
+<header class="top"><a class="brand" href="index.php" aria-label="Novara"><span class="mark">N</span><span class="wordmark">NOVARA</span></a><nav class="top-nav"><a class="back" href="index.php">← Novara Global Group</a><button class="lang" id="logout" type="button">Sair</button></nav></header>
+<main class="page"><div class="page-head"><div><p class="kicker" id="unitName">Novara</p><h1>Painel da empresa</h1></div>
+ <div><span class="badge pending" id="statusBadge">…</span> <a class="inline" id="viewPublic" href="#" hidden>Ver perfil público</a></div></div>
+<p class="note" id="statusNote" style="margin:-10px 0 24px"></p>
+<form class="form block" id="profileForm" novalidate><h2>Perfil</h2><p class="note">Estas informações aparecem no diretório depois de aprovadas.</p>
+ <div class="grid">
+  <label class="full"><span>Nome</span><input name="name" required maxlength="150"></label>
+  <label class="full"><span>Descrição</span><textarea name="description" rows="4" maxlength="2000"></textarea></label>
+  <label><span>Categoria</span><select name="category_id"></select></label>
+  <label><span>Telefone / WhatsApp</span><input name="phone" maxlength="40"></label>
+  <label><span>Cidade</span><input name="city" maxlength="100"></label>
+  <label><span>País</span><input name="country" maxlength="100"></label>
+  <label><span>Email público</span><input name="public_email" type="email" maxlength="150"></label>
+  <label><span>Site (https://…)</span><input name="website" maxlength="255"></label>
+ </div>
+ <div id="unitFieldsWrap" hidden><h2 style="margin-top:28px">Informação própria desta área</h2><div class="grid" id="unitFields" style="margin-top:14px"></div></div>
+ <div class="form-foot" style="margin-top:24px"><button class="btn btn-solid" type="submit">Guardar e enviar para análise</button><p class="form-msg" id="profileMsg" role="status"></p></div></form>
+<section class="block"><h2>Fotos <small id="photoCount" class="note"></small></h2><p class="note">JPG, PNG ou WebP, até 5 MB. As fotos ficam visíveis depois de aprovadas.</p>
+ <form id="photoForm" class="grid" style="margin-top:16px"><label><span>Foto</span><input type="file" name="photo" accept="image/jpeg,image/png,image/webp"></label><label><span>Legenda (opcional)</span><input name="caption" maxlength="150"></label>
+ <div class="form-foot full"><button class="btn btn-solid" type="submit">Enviar foto</button><p class="form-msg" id="photoMsg" role="status"></p></div></form>
+ <div class="gallery" id="gallery"></div></section>
+<section class="block"><h2>Mensagens recebidas</h2><div id="messages"></div></section>
+</main><footer class="foot"><a class="brand" href="index.php"><span class="mark">N</span><span class="wordmark">NOVARA</span></a><p>Beyond Business. Beyond Borders. © 2026 Novara. Protótipo demonstrativo, versão inicial.</p></footer><script src="js/api.js"></script><script src="js/painel.js"></script></body></html>

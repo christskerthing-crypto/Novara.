@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novara Mobili — Novara Global Group</title>
+<meta name="description" content="Mobilidade, transporte executivo, soluções para frotas, aluguer e parceiros de transporte, num projeto-piloto que está a ser estruturado.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/business.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="mobili.html" aria-label="Novara Mobili"><span class="mark">N</span><span class="wordmark">NOVARA</span></a>
+  <nav class="top-nav"><a class="back" href="index.php">← Novara Global Group</a><a class="back" href="conta.html?unit=mobili">Entrar / Registar</a><a class="btn btn-solid" href="#participar">Quero acompanhar</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker">Novara Mobili: Mobilidade e transporte</p>
+      <h1>Mobilidade e transporte, ligados a parceiros.</h1>
+      <p class="lead">Mobilidade, transporte executivo, soluções para frotas, aluguer e parceiros de transporte, num projeto-piloto que está a ser estruturado.</p>
+      <div class="cta"><a class="btn btn-solid" href="#participar">Quero acompanhar esta área</a><a class="btn btn-ghost" href="#reune">Ver o que reúne</a></div>
+    </div>
+    <div class="orbit" aria-hidden="true"><span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span><span class="core">N</span><span class="ucap">Novara Mobili</span></div>
+  </section>
+  <section class="sector" style="padding-bottom:0">
+    <div class="state"><span class="pill p3">Projeto-piloto a estruturar</span><span>Este é um projeto-piloto ainda a estruturar. A expansão é orientada por procura real, capacidade operacional e parcerias.</span></div>
+  </section>
+  <section class="sector" id="reune">
+    <div class="sec-head"><p class="kicker">Áreas de atuação</p><h2>O que a Novara Mobili reúne</h2><p class="sub">Soluções de mobilidade e de transporte, construídas com parceiros.</p></div>
+    <div class="pilots"><article class="pilot"><span class="ico">↗</span><h3>Mobilidade</h3><p>Soluções de mobilidade para pessoas e empresas.</p></article><article class="pilot"><span class="ico">◆</span><h3>Transporte executivo</h3><p>Serviços de transporte executivo.</p></article><article class="pilot"><span class="ico">▦</span><h3>Soluções para frotas</h3><p>Apoio a empresas com frotas de veículos.</p></article><article class="pilot"><span class="ico">⌂</span><h3>Aluguer</h3><p>Opções de aluguer de veículos.</p></article><article class="pilot"><span class="ico">◎</span><h3>Parceiros de transporte</h3><p>Operadores e empresas de transporte que queiram integrar o piloto.</p></article><article class="pilot"><span class="ico">✦</span><h3>Projeto-piloto</h3><p>O primeiro piloto será estruturado com parceiros antes de crescer.</p></article></div>
+  </section>
+  <section class="sector band">
+    <div class="sec-head"><p class="kicker">Quem pode participar</p><h2>Participantes desta área</h2></div>
+    <ul class="tags"><li>Empresas de transporte</li><li>Gestores de frotas</li><li>Empresas de aluguer</li><li>Pessoas e empresas que precisam de mobilidade</li></ul>
+    <div class="sec-head" style="margin-top:56px"><h2>Como vai funcionar</h2><p class="sub">Uma entrada, vários caminhos: a experiência começa na Novara Global e leva cada pessoa à unidade adequada.</p></div>
+    <ol class="steps"><li><span class="n">1</span><b>Entrar</b><p>Aceder à plataforma global.</p></li><li><span class="n">2</span><b>Identificar</b><p>Escolher uma necessidade ou área.</p></li><li><span class="n">3</span><b>Descobrir</b><p>Pesquisar organizações, serviços e oportunidades.</p></li><li><span class="n">4</span><b>Conectar</b><p>Solicitar contacto, apresentar proposta ou iniciar colaboração.</p></li></ol>
+  </section>
+  <section class="sector" id="diretorio" data-unit="mobili">
+    <div class="sec-head"><p class="kicker">Diretório</p><h2>Perfis da Novara Mobili</h2>
+      <p class="sub">Perfis aprovados pela equipa Novara. Quer aparecer aqui? <a class="inline" href="conta.html?unit=mobili">Registe a sua empresa nesta área</a>.</p></div>
+    <form class="search" id="dirForm" role="search"><label class="sr" for="dq">Pesquisar</label><input id="dq" type="search" autocomplete="off" placeholder="Pesquisar nesta área..."><button class="btn btn-solid" type="submit">Pesquisar</button></form>
+    <ul class="chips" id="dirChips"></ul>
+    <div id="dirResults" class="co-grid"></div>
+  </section>
+  <section class="sector partners" id="participar">
+    <div class="sec-head"><p class="kicker">Acompanhe esta área</p><h2>Quero acompanhar a Novara Mobili.</h2>
+      <p class="sub">Deixe o seu contacto para ser informado sobre o desenvolvimento desta área. Não introduza informações confidenciais.</p></div>
+    <form class="form" id="unitForm" data-endpoint="api/submit.php" novalidate>
+      <input type="hidden" name="kind" value="unit"><input type="hidden" name="unit" value="mobili">
+      <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="grid">
+        <label><span>Nome</span><input name="name" required autocomplete="name"></label>
+        <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+        <label class="full"><span>Organização (opcional)</span><input name="organization" autocomplete="organization"></label>
+        <label class="full"><span>Mensagem</span><textarea name="message" rows="4" placeholder="Em que está interessado nesta área?"></textarea></label>
+      </div>
+      <div class="form-foot" style="margin-top:22px"><button class="btn btn-solid" type="submit">Enviar contacto</button><p class="form-msg" role="status"></p></div>
+    </form>
+  </section>
+  <section class="sector band">
+    <div class="sec-head"><p class="kicker">Ecossistema</p><h2>Outras áreas Novara</h2></div>
+    <div class="others"><a href="business.html"><span class="ico">▦</span>Novara Business</a><a href="life.html"><span class="ico">✚</span>Novara Life</a><a href="talent.html"><span class="ico">✦</span>Novara Talent</a><a href="property.html"><span class="ico">⌂</span>Novara Property</a><a href="logistics.html"><span class="ico">◎</span>Novara Logistics</a></div>
+  </section>
+</main>
+<footer class="foot">
+  <a class="brand" href="index.php"><span class="mark">N</span><span class="wordmark">NOVARA</span></a>
+  <p>Beyond Business. Beyond Borders. © 2026 Novara. Protótipo demonstrativo, versão inicial.</p>
+  <nav><a href="index.php">Novara Global Group</a></nav>
+</footer>
+<script src="js/api.js"></script>
+<script src="js/directory.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
